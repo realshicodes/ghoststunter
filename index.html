@@ -6,7 +6,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
-<title>Ghost Stunter</title>
+<title>Riley’s Ghost Stunter</title>
 <link rel="preconnect" href="https://fonts.googleapis.com/">
 <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&amp;family=Kaushan+Script&amp;display=swap">
@@ -93,6 +93,7 @@
       <h2>Settings</h2>
       <div class="setnav">
         <button class="navitem" id="bGhost"><b>Ghost menu</b><span>Money, assists and extras</span></button>
+        <button class="navitem" id="bRealshi" hidden><b>Realshi menu</b><span>Owner tools. Press M anywhere</span></button>
         <button class="navitem" id="bAssist"><b>Assists</b><span>Auto balance wheelie</span></button>
         <button class="navitem" id="bExtras"><b>Extras</b><span>Redeem a promo code</span></button>
         <button class="navitem" id="bCredits"><b>Credits</b><span>Who made the game</span></button>
@@ -149,12 +150,13 @@
       <h2>Ghost menu</h2>
       <p class="lead">Riley’s Ghost Stunter extras. Cash <b id="gmCash">$0</b></p>
       <div class="set">
-        <span>Add money</span><div class="row"><button class="btn small" data-add="10000">+$10k</button><button class="btn small" data-add="100000">+$100k</button><button class="btn small" data-add="1000000">+$1M</button></div>
-        <span>Payout multiplier</span><div class="seg" id="segGPay"><button data-v="1">1x</button><button data-v="2">2x</button><button data-v="3">3x</button></div>
+        <span>Difficulty</span><div class="seg" id="segGDiff"><button data-v="easy">Easy</button><button data-v="normal">Normal</button><button data-v="hard">Hard</button></div>
+        <span>Name</span><input id="gmName" maxlength="14" placeholder="Your name">
+        <span>Name color</span><input id="gmCol" type="color" value="#ffffff">
+        <span>Save data</span><div class="row"><button class="btn small" id="gmExp">Export</button><label class="btn small filebtn">Import<input type="file" id="gmImp" accept="application/json" hidden></label></div>
         <span>Auto balance wheelie</span><div class="seg" id="segGAuto"><button data-v="off">Off</button><button data-v="on">On</button></div>
         <label for="gmAng">Balance angle <b id="gmAngV">0°</b></label><input id="gmAng" type="range" min="-12" max="8" step="1" value="0">
         <span>Anti loop</span><div class="seg" id="segGAnti"><button data-v="off">Off</button><button data-v="on">On</button></div>
-        <span>Motion blur</span><div class="seg" id="segGBlur"><button data-v="off">Off</button><button data-v="on">On</button></div>
         <span>Rainbow plastics</span><div class="seg" id="segGRain"><button data-v="off">Off</button><button data-v="on">On</button></div>
         <span>Underglow</span><div class="seg wrapseg" id="segGGlow"><button data-v="off">Off</button><button data-v="white">White</button><button data-v="blue">Blue</button><button data-v="pink">Pink</button><button data-v="green">Green</button><button data-v="red">Red</button><button data-v="rainbow">Rainbow</button><button data-v="pulse">Pulse</button></div>
         <span>Remove decals</span><div class="seg" id="segGDec"><button data-v="off">Off</button><button data-v="on">On</button></div>
@@ -166,6 +168,23 @@
         <label for="gmCharmS">Charm size</label><input id="gmCharmS" type="range" min="20" max="100" value="50">
       </div>
       <div class="row"><button class="btn primary" id="bGhostBack">Done</button></div>
+    </div>
+  </section>
+
+  <section id="scrRealshi" class="screen panel-wrap ghostmenu" hidden>
+    <div class="gmfx" aria-hidden="true"><i>👻</i><i>👻</i><i>👻</i><i>👻</i><i>👻</i><i>👻</i><i>👻</i></div>
+    <div class="panel">
+      <h2>Realshi menu</h2>
+      <p class="lead">Owner tools. Press M to open or close. Cash <b id="rsCash">$0</b></p>
+      <div class="set">
+        <span>Money giver</span><div class="row"><button class="btn small" data-rs="1000">+$1k</button><button class="btn small" data-rs="100000">+$100k</button><button class="btn small" data-rs="1000000">+$1M</button></div>
+        <span>Exact amount</span><div class="row"><input id="rsAmt" type="number" min="0" step="1" placeholder="Amount"><button class="btn small" id="rsGive">Give</button></div>
+        <span>Owner bike top speed</span><div class="row"><input id="rsSpd" type="number" min="0" max="5000" step="10" placeholder="mph, 0 uses mod"></div>
+        <label for="rsSpdR">Speed slider <b id="rsSpdV">0 mph</b></label><input id="rsSpdR" type="range" min="0" max="3000" step="10" value="0">
+        <span>Own every mod</span><div class="row"><button class="btn small" id="rsOwn">Unlock all</button></div>
+        <span>Difficulty</span><div class="seg" id="segRDiff"><button data-v="easy">Easy</button><button data-v="normal">Normal</button><button data-v="hard">Hard</button></div>
+      </div>
+      <div class="row"><button class="btn primary" id="bRealshiBack">Done</button></div>
     </div>
   </section>
 
@@ -252,7 +271,7 @@
   </section>
 
   <div id="wipe" aria-hidden="true"><i></i></div>
-  <div id="rotate">Turn your phone sideways like a good boy to play.</div>
+  <div id="rotate">Turn your phone sideways to ride.</div>
 </div>
 <script data-sg src="assets/game.81924eac.js"></script>
 
