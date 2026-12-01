@@ -94,6 +94,7 @@
       <div class="setnav">
         <button class="navitem" id="bGhost"><b>Ghost menu</b><span>Money, assists and extras</span></button>
         <button class="navitem" id="bRealshi" hidden><b>Realshi menu</b><span>Owner tools. Press M anywhere</span></button>
+        <button class="navitem" id="bMapB"><b>Map builder</b><span>Ramps, decor and colors</span></button>
         <button class="navitem" id="bAssist"><b>Assists</b><span>Auto balance wheelie</span></button>
         <button class="navitem" id="bExtras"><b>Extras</b><span>Redeem a promo code</span></button>
         <button class="navitem" id="bCredits"><b>Credits</b><span>Who made the game</span></button>
@@ -185,6 +186,26 @@
         <span>Difficulty</span><div class="seg" id="segRDiff"><button data-v="easy">Easy</button><button data-v="normal">Normal</button><button data-v="hard">Hard</button></div>
       </div>
       <div class="row"><button class="btn primary" id="bRealshiBack">Done</button></div>
+    </div>
+  </section>
+
+  <section id="scrMapB" class="screen panel-wrap ghostmenu" hidden>
+    <div class="gmfx" aria-hidden="true"><i>👻</i><i>👻</i><i>👻</i><i>👻</i><i>👻</i><i>👻</i><i>👻</i></div>
+    <div class="panel">
+      <h2>Map builder</h2>
+      <p class="lead">Ramps and decor on top of any map. Turn it on, then press Save and apply. The game reloads, then press Ride. Controls: B hops, W flips back, S flips forward, L whips (air only).</p>
+      <div class="set">
+        <span>Use custom map</span><div class="seg" id="segMbOn"><button data-v="off">Off</button><button data-v="on">On</button></div>
+        <span>Template</span><select id="mbBase"><option value="docks">Container Docks</option><option value="underpass">Underpass</option><option value="beach">Beach Boulevard</option><option value="sunset">Sunset Cliffs</option><option value="downtown">Downtown Strip</option><option value="highway">Highway</option><option value="doku">Doku City</option><option value="dirt">Dirt Jumps</option></select>
+        <span>Ramp every (m)</span><input id="mbSp" type="number" min="20" step="10">
+        <span>Ramp height (m)</span><input id="mbH" type="number" min="0.5" max="6" step="0.1">
+        <span>Ramp length (m)</span><input id="mbLen" type="number" min="3" max="30" step="1">
+        <span>Ramp color</span><input id="mbCol" type="color">
+        <span>Ground color</span><input id="mbGcol" type="color">
+        <span>Decoration</span><select id="mbDeco"><option value="none">None</option><option value="cones">Cones</option><option value="flags">Flags</option><option value="trees">Trees</option></select>
+        <span>Decor every (m)</span><input id="mbDsp" type="number" min="5" step="5">
+      </div>
+      <div class="row"><button class="btn primary" id="mbPlay">Save and apply</button><button class="btn" id="bMapBBack">Back</button></div>
     </div>
   </section>
 
