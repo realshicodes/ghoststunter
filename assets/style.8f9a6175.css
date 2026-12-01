@@ -363,3 +363,23 @@ body.touchmode.hasdash.dash-egg #hFeed{top:calc(max(14px,env(safe-area-inset-top
 .btn:hover{transform:translateY(-1px)}
 .mitem{transition:letter-spacing .2s,padding-left .2s}
 .mitem:hover{letter-spacing:.03em}
+
+[hidden]{display:none!important}
+.panel{border-radius:22px;box-shadow:0 24px 70px rgba(0,0,0,.6),inset 0 1px 0 rgba(255,255,255,.08);background:linear-gradient(160deg,rgba(24,24,24,.9),rgba(8,8,8,.92))}
+.btn,.seg,.seg button{border-radius:999px}
+.mitem{border-radius:16px;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.04);backdrop-filter:blur(8px);margin:6px 0;transition:background .2s,transform .2s,border-color .2s}
+.mitem:hover{background:rgba(255,255,255,.12);border-color:#fff;transform:translateX(6px)}
+.mitem.go{background:#fff;color:#000}
+.tstats>div{border:1px solid rgba(255,255,255,.12);border-radius:14px;background:rgba(255,255,255,.04);padding:8px 12px}
+.set input:not([type=range]):not([type=color]){background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.2);color:#fff;border-radius:10px;padding:7px 10px;font:inherit}
+#boot{position:absolute;inset:0;z-index:99999;background:radial-gradient(60% 50% at 50% 40%,#1a1a1a,#000);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;color:#fff;transition:opacity .6s}
+#boot.out{opacity:0;pointer-events:none}
+#boot .bt{font-weight:900;font-stretch:125%;font-size:clamp(30px,8vh,76px);letter-spacing:.04em}
+#boot .bs{color:#A6A6A6;letter-spacing:.2em;text-transform:uppercase;font-size:clamp(11px,2vh,16px)}
+#boot .bw{font-size:clamp(18px,3.4vh,30px);margin-top:10px}
+#boot input{background:rgba(255,255,255,.06);border:2px solid #fff;color:#fff;border-radius:14px;padding:10px 14px;font:inherit;font-size:18px;text-align:center;width:min(280px,70vw)}
+#boot .bc{display:flex;gap:10px}
+#boot .sw{width:28px;height:28px;border-radius:50%;border:2px solid transparent;cursor:pointer}
+#boot .sw.on{border-color:#fff;transform:scale(1.2)}
+.mitem.go span{background:none;-webkit-text-fill-color:#000;color:#000}
+.mitem.go kbd{background:#000;color:#fff}
