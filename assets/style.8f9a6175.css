@@ -383,3 +383,15 @@ body.touchmode.hasdash.dash-egg #hFeed{top:calc(max(14px,env(safe-area-inset-top
 #boot .sw.on{border-color:#fff;transform:scale(1.2)}
 .mitem.go span{background:none;-webkit-text-fill-color:#000;color:#000}
 .mitem.go kbd{background:#000;color:#fff}
+.title-col{gap:clamp(5px,1.3vh,14px);margin:auto 0}
+.logo{font-size:clamp(32px,min(10.5vh,9vw),104px)}
+.modtag{font-size:clamp(11px,2.2vh,20px)}
+.menu{gap:2px}
+.mitem{font-size:clamp(17px,3.5vh,32px);padding:.22em .7em;margin:2px 0}
+.spot{padding:.4em .8em;font-size:12px}
+.tstats>div{padding:5px 10px}
+.tstats b{font-size:clamp(15px,2.6vh,24px)}
+.riding{font-size:clamp(12px,1.8vh,16px)}
+@media (max-height:640px){.mitem small,.tstats{display:none}.gcred{display:none}}
+@media (max-height:440px){.riding,.slash{display:none}.logo{font-size:clamp(28px,11vh,52px)}.mitem{font-size:clamp(15px,5.2vh,22px);padding:.12em .6em}.spot{padding:.3em .7em;font-size:11px}}
+.panel,.gpanel{max-height:100%;overflow:auto}
