@@ -395,3 +395,6 @@ body.touchmode.hasdash.dash-egg #hFeed{top:calc(max(14px,env(safe-area-inset-top
 @media (max-height:640px){.mitem small,.tstats{display:none}.gcred{display:none}}
 @media (max-height:440px){.riding,.slash{display:none}.logo{font-size:clamp(28px,11vh,52px)}.mitem{font-size:clamp(15px,5.2vh,22px);padding:.12em .6em}.spot{padding:.3em .7em;font-size:11px}}
 .panel,.gpanel{max-height:100%;overflow:auto}
+
+.set select{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.2);color:#fff;border-radius:10px;padding:7px 10px;font:inherit}
+.set select option{background:#111}
