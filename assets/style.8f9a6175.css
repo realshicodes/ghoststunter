@@ -398,3 +398,15 @@ body.touchmode.hasdash.dash-egg #hFeed{top:calc(max(14px,env(safe-area-inset-top
 
 .set select{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.2);color:#fff;border-radius:10px;padding:7px 10px;font:inherit}
 .set select option{background:#111}
+
+#ctrlhint{position:absolute;right:14px;top:92px;z-index:6;display:none;grid-template-columns:auto 1fr;gap:3px 10px;padding:12px 14px;max-width:min(240px,42vw);background:rgba(0,0,0,.74);border:1px solid rgba(255,255,255,.22);border-radius:14px;font-size:11.5px;color:#fff;pointer-events:none}
+#ctrlhint b{grid-column:1/-1;font-size:12px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:3px}
+#ctrlhint span{font-weight:800;text-align:right;color:#fff}
+#ctrlhint i{font-style:normal;color:#BDBDBD}
+@media (max-height:520px){#ctrlhint{font-size:9.5px;padding:8px 10px;gap:1px 8px;top:60px}}
+
+.mitem,.panel{backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+.panel{background:rgba(14,14,14,.96)}
+.logo{filter:none!important}
+.gmfx i{filter:none!important;opacity:.14}
+.gmfx::before{inset:-10%;will-change:transform}
